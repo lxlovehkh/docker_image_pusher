@@ -1,10 +1,6 @@
-busybox:latest
-ghcr.io/langgenius/dify-api:latest
-ghcr.io/langgenius/dify-web:latest
-ghcr.io/langgenius/dify-sandbox:0.2.15
-ghcr.io/langgenius/dify-plugin-daemon:0.6.10-local
-ghcr.io/langgenius/dify-agent-backend:latest
-ghcr.io/langgenius/dify-agent-local-sandbox:latest
-nginx:latest
-cr.weaviate.io/semitechnologies/weaviate:1.39.13
-
+docker.langfuse.com/langfuse/langfuse:4.94.0
+docker.langfuse.com/langfuse/langfuse-worker:4.94.0
+clickhouse/clickhouse-server:26.3.62.3
+cgr.dev/chainguard/minio:latest
+redis:7
+postgres:17
