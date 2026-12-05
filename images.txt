@@ -1,6 +1,1 @@
-langfuse/langfuse:4.94.0
-langfuse/langfuse-worker:4.94.0
-clickhouse/clickhouse-server:26.3.62.3
 cgr.dev/chainguard/minio:latest
-redis:7
-postgres:17
